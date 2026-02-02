@@ -1,0 +1,50 @@
+{
+  "saldo": 1.000000000002792e+24,
+  "weekly_limit": 10000000.0,
+  "weekly_spent": 8740000.0,
+  "week_start": "2026-02-02",
+  "transactions": [
+    {
+      "tipe": "pemasukan",
+      "jumlah": 250000.0,
+      "tanggal": "2026-02-02",
+      "keterangan": "Pemasukan"
+    },
+    {
+      "tipe": "pengeluaran",
+      "jumlah": 6001.0,
+      "tanggal": "2026-02-02",
+      "keterangan": "Pengeluaran"
+    },
+    {
+      "tipe": "pengeluaran",
+      "jumlah": 40000.0,
+      "tanggal": "2026-02-02",
+      "keterangan": "Pengeluaran"
+    },
+    {
+      "tipe": "pengeluaran",
+      "jumlah": 4000000.0,
+      "tanggal": "2026-02-02",
+      "keterangan": "Pengeluaran"
+    },
+    {
+      "tipe": "pengeluaran",
+      "jumlah": 3000000.0,
+      "tanggal": "2026-02-02",
+      "keterangan": "Pengeluaran"
+    },
+    {
+      "tipe": "pengeluaran",
+      "jumlah": 1500000.0,
+      "tanggal": "2026-02-02",
+      "keterangan": "Pengeluaran"
+    },
+    {
+      "tipe": "pemasukan",
+      "jumlah": 1.000000000002292e+24,
+      "tanggal": "2026-02-02",
+      "keterangan": "Pemasukan"
+    }
+  ]
+}
